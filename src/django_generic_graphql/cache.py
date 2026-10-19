@@ -207,3 +207,4 @@ async def aset_cached_list(*args, **kwargs) -> None:
 
 async def ainvalidate_model(model_cls: Type[models.Model]) -> None:
     await get_cache_backend().ainvalidate_model(model_cls)
+

@@ -58,3 +58,4 @@ def get_or_create_input_type(
 
     _INPUT_TYPE_REGISTRY[name] = strawberry_decorated
     return strawberry_decorated
+

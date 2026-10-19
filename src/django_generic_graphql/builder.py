@@ -139,3 +139,4 @@ def generate_generic_async_graphql(
 
 # Clean alias
 generate_generic_schema = generate_generic_async_graphql
+

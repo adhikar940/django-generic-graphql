@@ -289,3 +289,4 @@ def build_model_mutations(
             mutations_dict[extra_name] = strawberry.field(extra_val)
 
     return mutations_dict
+

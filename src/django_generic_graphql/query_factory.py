@@ -135,3 +135,4 @@ def build_model_queries(
             queries_dict[extra_name] = strawberry.field(extra_val)
 
     return queries_dict
+

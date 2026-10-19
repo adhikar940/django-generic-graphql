@@ -276,3 +276,4 @@ def get_or_create_payload_type(
 
     _PAYLOAD_TYPE_REGISTRY[name] = strawberry_decorated
     return strawberry_decorated
+

@@ -128,3 +128,4 @@ def get_required_fields(model_cls: Type[models.Model], allowed_cols: Optional[Li
             continue
         required.append(fname)
     return required
+

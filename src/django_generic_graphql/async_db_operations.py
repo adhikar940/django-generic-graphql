@@ -424,3 +424,4 @@ async def async_delete_record(
     if success and is_cache_enabled():
         await ainvalidate_model(model_cls)
     return deleted_id, success, errs
+

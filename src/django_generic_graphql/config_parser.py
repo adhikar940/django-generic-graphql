@@ -200,3 +200,4 @@ def normalize_model_config(
         "queries": queries_cfg,
         "mutations": mutations_cfg,
     }
+

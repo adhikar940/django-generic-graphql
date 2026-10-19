@@ -1,8 +1,8 @@
 # django-generic-graphql
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Python Versions](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](https://pypi.org)
-[![Django Versions](https://img.shields.io/badge/django-4.2%20%7C%205.0%20%7C%205.1-green)](https://djangoproject.com)
+[![Python Versions](https://img.shields.io/badge/python-3.14-blue)](https://pypi.org)
+[![Django Versions](https://img.shields.io/badge/django-6.1-green)](https://djangoproject.com)
 [![Strawberry GraphQL](https://img.shields.io/badge/GraphQL-Strawberry-orange)](https://strawberry.rocks)
 
 An automated, config-driven **Asynchronous GraphQL Engine for Django** powered by **Strawberry GraphQL**.
@@ -47,8 +47,8 @@ pip install git+https://github.com/your-username/django-generic-graphql.git
 ```
 
 ### Dependencies
-* Python `>= 3.10`
-* Django `>= 4.2`
+* Python `>= 3.14`
+* Django `>= 6.1`
 * Strawberry GraphQL `>= 0.210.0`
 * asgiref `>= 3.7.0`
 
@@ -305,3 +305,4 @@ pytest
 ## 📄 License
 
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+

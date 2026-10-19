@@ -180,3 +180,4 @@ def get_or_create_model_filter_type(
 
     _FILTER_TYPE_REGISTRY[cache_key] = strawberry_decorated
     return strawberry_decorated
+

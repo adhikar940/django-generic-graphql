@@ -223,3 +223,4 @@ def sync_delete_record(
             return pk_val, True, None
     except Exception as e:
         return pk_val, False, [str(e)]
+
