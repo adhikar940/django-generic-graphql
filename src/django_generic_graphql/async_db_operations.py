@@ -77,12 +77,12 @@ def parse_nested_filters(
 def extract_relation_paths_from_info(
     model_cls: Type[models.Model],
     info: Any,
-    subfield: str = "data",
+    subfield: str = "items",
     max_depth: int = 3
 ) -> List[str]:
     """
     Extracts valid single-valued relation paths (ForeignKeys and OneToOneFields)
-    requested in the GraphQL query under `subfield` (default: 'data') to optimize
+    requested in the GraphQL query under `subfield` (default: 'items') to optimize
     ORM query execution via select_related.
     """
     if not info or not hasattr(info, "selected_fields") or not info.selected_fields:
@@ -154,7 +154,7 @@ async def async_fetch_list(
     Asynchronously queries, filters, searches, orders, and paginates a model queryset.
     Optimizes relational lookups with select_related based on GraphQL field selection.
     Returns:
-      {"total": int, "offset": int, "limit": int, "data": list}
+      {"total": int, "offset": int, "limit": int, "items": list}
     """
     # 0. Check cache if enabled
     cache_active = is_cache_enabled()
@@ -221,7 +221,7 @@ async def async_fetch_list(
         "total": total,
         "offset": offset,
         "limit": limit,
-        "data": items,
+        "items": items,
     }
 
     # 8. Store in cache if enabled

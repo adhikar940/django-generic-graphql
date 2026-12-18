@@ -140,7 +140,7 @@ query {
     total
     offset
     limit
-    data {
+    items {
       id
       title
       rating

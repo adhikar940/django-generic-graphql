@@ -209,7 +209,7 @@ def get_or_create_paginated_type(
       total: Int
       offset: Int
       limit: Int
-      data: [ItemType]
+      items: [ItemType]
     """
     name = type_name or f"Async_{model_cls._meta.app_label}_{model_cls.__name__}PaginatedType"
     if name in _PAGINATED_TYPE_REGISTRY:
@@ -219,7 +219,7 @@ def get_or_create_paginated_type(
         "total": int,
         "offset": int,
         "limit": int,
-        "data": List[item_type],
+        "items": List[item_type],
     }
 
     attrs = {
@@ -227,7 +227,7 @@ def get_or_create_paginated_type(
         "total": 0,
         "offset": 0,
         "limit": 10,
-        "data": dataclasses.field(default_factory=list),
+        "items": dataclasses.field(default_factory=list),
     }
 
     dynamic_cls = type(name, (), attrs)

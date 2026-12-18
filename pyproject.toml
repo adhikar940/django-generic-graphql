@@ -57,6 +57,9 @@ redis = [
 [tool.hatch.build.targets.wheel]
 packages = ["src/django_generic_graphql"]
 
+[tool.hatch.build.targets.sdist]
+exclude = ["examples"]
+
 [tool.pytest.ini_options]
 DJANGO_SETTINGS_MODULE = "tests.test_settings"
 python_files = ["test_*.py"]

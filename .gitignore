@@ -34,3 +34,6 @@ Thumbs.db
 db.sqlite3
 local_settings.py
 
+# Local documentation / notes
+PUBLISHING.md
+

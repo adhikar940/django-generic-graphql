@@ -144,8 +144,8 @@ async def test_async_read_operations():
         limit=10
     )
     assert res["total"] == 1
-    assert len(res["data"]) == 1
-    assert res["data"][0].title == "Brave New World"
+    assert len(res["items"]) == 1
+    assert res["items"][0].title == "Brave New World"
 
     # 4. async_fetch_list with nested relation filter (author__name)
     res_nested = await async_fetch_list(
@@ -155,7 +155,7 @@ async def test_async_read_operations():
         limit=10
     )
     assert res_nested["total"] == 1
-    assert res_nested["data"][0].title == "Fahrenheit 451"
+    assert res_nested["items"][0].title == "Fahrenheit 451"
 
 
 @pytest.mark.django_db(transaction=True)
@@ -191,7 +191,7 @@ async def test_graphql_execution():
     query {
         allCategorys(search: "Science") {
             total
-            data {
+            items {
                 name
                 description
             }
@@ -201,7 +201,7 @@ async def test_graphql_execution():
     q_result = await schema.execute(list_query)
     assert q_result.errors is None
     assert q_result.data["allCategorys"]["total"] >= 1
-    assert q_result.data["allCategorys"]["data"][0]["name"] == "Science Fiction"
+    assert q_result.data["allCategorys"]["items"][0]["name"] == "Science Fiction"
 
 
 @pytest.mark.django_db(transaction=True)
